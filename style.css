@@ -1,0 +1,66 @@
+.title {
+    font-family: "Pinyon Script", cursive;
+    font-weight: 500;
+    font-style: normal;
+}
+body {
+    /* background: linear-gradient(135deg, #4facfe, #00f2fe); */
+    background-image: url('fundo.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgb(255, 230, 161);
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 2000px;
+    background: rgba(146, 1, 1, 0.836);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(68, 0, 0, 0.5);
+}
+
+.perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid rgb(241, 241, 241);
+}
+
+h1 {
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.links a {
+    display: block;
+    background: rgb(255, 255, 255);
+    color: #6e4a14c2;
+    text-decoration: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.links a i {
+    margin-right: 8px;
+}
+
+.links a:hover {
+    background: #660202;
+    color: #690000;
+    transform: scale(1.05);
+}
